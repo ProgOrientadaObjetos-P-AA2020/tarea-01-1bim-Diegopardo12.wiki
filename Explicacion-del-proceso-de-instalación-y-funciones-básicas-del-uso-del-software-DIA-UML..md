@@ -17,3 +17,4 @@ Dia está diseñado como un sustituto de la aplicación comercial Visio de Micro
 
 
 
+![imagen 4](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-01-1bim-Diegopardo12/blob/master/Sin%20títufo.png)
