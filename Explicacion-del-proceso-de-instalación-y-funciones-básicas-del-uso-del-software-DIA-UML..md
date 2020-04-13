@@ -4,6 +4,8 @@ La forma de instalacion es basica y sencilla, ingresamos al portal principal del
 ![imagen 1](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-01-1bim-Diegopardo12/blob/master/Sin%20título.png)
 
 Despues  de haber realizado la descarga, comenzamos la instalación seleccionando el idioma de preferencia luego procedemos a instalar .
+
+
 ![imagen 2](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-01-1bim-Diegopardo12/blob/master/1.png)
 ![imagen 3](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-01-1bim-Diegopardo12/blob/master/2.png)
 
