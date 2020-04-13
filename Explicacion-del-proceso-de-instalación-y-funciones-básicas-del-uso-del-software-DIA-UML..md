@@ -1,7 +1,11 @@
 ### Instalación del Software DIA-UML.
 La forma de instalacion es basica y sencilla, ingresamos al portal principal del software despues procedemos a decargar la ultima version disponible del  programa.
-Despues  de haber realizado la descarga, comenzamos la instalación seleccionando el idioma de preferencia luego procedemos a instalar .
 
+![imagen 1](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-01-1bim-Diegopardo12/blob/master/Sin%20título.png)
+
+Despues  de haber realizado la descarga, comenzamos la instalación seleccionando el idioma de preferencia luego procedemos a instalar .
+![imagen 2](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-01-1bim-Diegopardo12/blob/master/1.png)
+![imagen 3](https://github.com/ProgOrientadaObjetos-P-AA2020/tarea-01-1bim-Diegopardo12/blob/master/2.png)
 
 ### ¿Para que sirve el Software DIA-UML?
 Dia es una aplicación desarrollada para crear una gran variedad de diagramas. Dia es fácil de aprender y lo suficientemente 
