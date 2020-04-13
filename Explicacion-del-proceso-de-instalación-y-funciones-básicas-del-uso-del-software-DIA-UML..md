@@ -1,7 +1,7 @@
 ### Instalación del Software DIA-UML.
 La forma de instalacion es basica y sencilla, ingresamos al portal principal del software despues procedemos a decargar la ultima version disponible del  programa.
 
-![](https://photos.app.goo.gl/VuGmv3nZhVfMuVLd8)
+![f](https://utpl.instructure.com/files/folder/users_71521/imagenes?preview=2122122)
 
 Despues  de haber realizado la descarga, comenzamos la instalación seleccionando el idioma de preferencia luego procedemos a instalar .
 
